@@ -1,0 +1,10 @@
+name: Generate Documentation
+
+on:
+  - pull_request
+
+jobs:
+  docs:
+    uses: Omochice/workflows/renovate-auto-merge.yml@main
+    with:
+      pr_number: ${{github.event.pull_request.number}}
